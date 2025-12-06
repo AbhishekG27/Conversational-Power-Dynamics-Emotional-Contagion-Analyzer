@@ -461,4 +461,4 @@ This makes it valuable for **real-world applications** where understanding conve
 
 **Built with ❤️ for advanced conversation analysis**
 
-*Last updated: 2024*
+*Last updated: 2025*
