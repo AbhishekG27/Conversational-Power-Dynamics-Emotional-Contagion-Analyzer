@@ -1,0 +1,42 @@
+streamlit>=1.28.0
+plotly>=5.17.0
+pandas>=2.0.0
+numpy>=1.24.0
+transformers>=4.30.0
+torch>=2.0.0
+tf-keras>=2.15.0
+
+# Additional NLP Models
+transformers>=4.30.0
+torch>=2.0.0
+sentence-transformers>=2.2.0
+scikit-learn>=1.3.0
+spacy>=3.6.0
+networkx>=3.1
+scikit-learn>=1.3.0
+matplotlib>=3.7.0
+seaborn>=0.12.0
+nltk>=3.8.0
+textstat>=0.7.3
+python-dateutil>=2.8.2
+
+# Optional: Multimodal support (audio/video processing)
+# For audio transcription (recommended - more accurate):
+# openai-whisper>=20230918
+
+# For audio transcription (alternative - faster):
+# SpeechRecognition>=3.10.0
+# pydub>=0.25.1
+
+# For video processing:
+# pydub>=0.25.1
+# ffmpeg (install separately via system package manager)
+
+# For PDF export:
+reportlab>=4.0.0
+
+# For live camera/microphone (optional):
+# opencv-python>=4.8.0
+# pyaudio>=0.2.14
+# streamlit-webrtc>=0.44.0
+

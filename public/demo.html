@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Demo - Conversation Analyzer</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <script src="https://cdn.plot.ly/plotly-latest.min.js"></script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <a href="index.html" style="text-decoration: none; display: flex; align-items: center; gap: 10px;">
+                    <img src="https://images.unsplash.com/photo-1611162617474-5b21e879e113?w=80&h=80&fit=crop&crop=center" alt="Logo" class="logo-img">
+                    <span class="logo-text" style="display: none;">NLP Analyzer</span>
+                </a>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="techniques.html" class="nav-link">NLP Techniques</a></li>
+                <li><a href="applications.html" class="nav-link">Applications</a></li>
+                <li><a href="features.html" class="nav-link">Features</a></li>
+                <li><a href="demo.html" class="nav-link active">Demo</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Demo Hero -->
+    <section class="page-hero">
+        <div class="page-hero-background">
+            <div class="gradient-orb orb-1"></div>
+            <div class="gradient-orb orb-2"></div>
+        </div>
+        <div class="container">
+            <div class="page-hero-content">
+                <h1 class="page-title">Try the Demo</h1>
+                <p class="page-subtitle">Experience the Power of Advanced NLP Analysis</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Input Methods Section -->
+    <section class="demo-page">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Multiple Input Methods</h2>
+                <p class="section-subtitle">Choose the Best Way to Analyze Your Conversations</p>
+            </div>
+            
+            <div class="input-methods-grid">
+                <!-- Text Input -->
+                <div class="input-method-card" data-aos="fade-up">
+                    <div class="method-icon-wrapper">
+                        <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=200&h=200&fit=crop" alt="Text Input" class="method-icon">
+                    </div>
+                    <h3>Text Input</h3>
+                    <p class="method-category">Direct Text Entry</p>
+                    <ul class="method-features">
+                        <li>Paste conversation text directly</li>
+                        <li>Upload TXT or CSV files</li>
+                        <li>Format: "Speaker: text"</li>
+                        <li>Instant processing</li>
+                    </ul>
+                    <div class="method-formats">
+                        <strong>Supported Formats:</strong> TXT, CSV
+                    </div>
+                </div>
+                
+                <!-- Audio Upload -->
+                <div class="input-method-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="method-icon-wrapper">
+                        <img src="https://images.unsplash.com/photo-1478737270239-2f02b77fc618?w=200&h=200&fit=crop" alt="Audio Upload" class="method-icon">
+                    </div>
+                    <h3>Audio Upload</h3>
+                    <p class="method-category">Audio File Transcription</p>
+                    <ul class="method-features">
+                        <li>Upload audio recordings</li>
+                        <li>Automatic transcription</li>
+                        <li>Whisper or SpeechRecognition</li>
+                        <li>Edit transcribed text</li>
+                    </ul>
+                    <div class="method-formats">
+                        <strong>Supported Formats:</strong> MP3, WAV, M4A, FLAC, OGG
+                    </div>
+                </div>
+                
+                <!-- Video Upload -->
+                <div class="input-method-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="method-icon-wrapper">
+                        <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?w=200&h=200&fit=crop" alt="Video Upload" class="method-icon">
+                    </div>
+                    <h3>Video Upload</h3>
+                    <p class="method-category">Video File Processing</p>
+                    <ul class="method-features">
+                        <li>Upload video files</li>
+                        <li>Extract audio automatically</li>
+                        <li>Transcribe video content</li>
+                        <li>Analyze video conversations</li>
+                    </ul>
+                    <div class="method-formats">
+                        <strong>Supported Formats:</strong> MP4, AVI, MOV, MKV
+                    </div>
+                </div>
+                
+                <!-- Live Recording -->
+                <div class="input-method-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="method-icon-wrapper">
+                        <img src="https://images.unsplash.com/photo-1587825140708-dfaf72ae4b04?w=200&h=200&fit=crop" alt="Live Recording" class="method-icon">
+                    </div>
+                    <h3>Live Recording</h3>
+                    <p class="method-category">Real-Time Capture</p>
+                    <ul class="method-features">
+                        <li>Record from microphone</li>
+                        <li>Live video recording</li>
+                        <li>Real-time transcription</li>
+                        <li>Instant analysis</li>
+                    </ul>
+                    <div class="method-formats">
+                        <strong>Requirements:</strong> Microphone, Camera (optional)
+                    </div>
+                </div>
+                
+                <!-- Robot Interaction -->
+                <div class="input-method-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="method-icon-wrapper">
+                        <img src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=200&h=200&fit=crop" alt="Robot Interaction" class="method-icon">
+                    </div>
+                    <h3>Robot Interaction</h3>
+                    <p class="method-category">AI-Powered Analysis</p>
+                    <ul class="method-features">
+                        <li>Chatbot conversations</li>
+                        <li>AI assistant interactions</li>
+                        <li>Automated analysis</li>
+                        <li>Human-robot dialogue</li>
+                    </ul>
+                    <div class="method-formats">
+                        <strong>Use Cases:</strong> Chatbots, Virtual Assistants, AI Systems
+                    </div>
+                </div>
+                
+                <!-- API Integration -->
+                <div class="input-method-card" data-aos="fade-up" data-aos-delay="500">
+                    <div class="method-icon-wrapper">
+                        <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=200&h=200&fit=crop" alt="API Integration" class="method-icon">
+                    </div>
+                    <h3>API Integration</h3>
+                    <p class="method-category">Programmatic Access</p>
+                    <ul class="method-features">
+                        <li>REST API endpoints</li>
+                        <li>Batch processing</li>
+                        <li>Webhook support</li>
+                        <li>Custom integrations</li>
+                    </ul>
+                    <div class="method-formats">
+                        <strong>Integration:</strong> REST API, Webhooks, SDK
+                    </div>
+                </div>
+            </div>
+            
+            <div class="demo-cta">
+                <h2>Ready to Get Started?</h2>
+                <p>Choose your preferred input method and start analyzing conversations in seconds!</p>
+                <div class="demo-buttons">
+                    <a href="http://localhost:8501" target="_blank" class="btn btn-primary btn-large">
+                        Launch Dashboard
+                    </a>
+                    <a href="#instructions" class="btn btn-secondary btn-large">
+                        View Instructions
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Features Showcase -->
+    <section class="demo-features-showcase bg-light">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Advanced Features</h2>
+                <p class="section-subtitle">Powerful Capabilities for Every Use Case</p>
+            </div>
+            
+            <div class="features-grid">
+                <div class="feature-card" data-aos="zoom-in">
+                    <div class="feature-icon-large">
+                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=150&h=150&fit=crop" alt="Multimodal">
+                    </div>
+                    <h4>Multimodal Processing</h4>
+                    <p>Analyze conversations from multiple sources: text, audio, video, and live streams. Extract insights from any conversation format.</p>
+                </div>
+                
+                <div class="feature-card" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="feature-icon-large">
+                        <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=150&h=150&fit=crop" alt="Real-time">
+                    </div>
+                    <h4>Real-Time Analysis</h4>
+                    <p>Get instant results with live transcription and real-time analysis. See insights as conversations happen.</p>
+                </div>
+                
+                <div class="feature-card" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="feature-icon-large">
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=150&h=150&fit=crop" alt="Batch">
+                    </div>
+                    <h4>Batch Processing</h4>
+                    <p>Process multiple conversations at once. Upload multiple files or use API for bulk analysis.</p>
+                </div>
+                
+                <div class="feature-card" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="feature-icon-large">
+                        <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=150&h=150&fit=crop" alt="Export">
+                    </div>
+                    <h4>Multiple Export Formats</h4>
+                    <p>Export results as CSV, PDF, JSON, or integrate directly via API. Flexible output options for any workflow.</p>
+                </div>
+                
+                <div class="feature-card" data-aos="zoom-in" data-aos-delay="400">
+                    <div class="feature-icon-large">
+                        <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=150&h=150&fit=crop" alt="Custom">
+                    </div>
+                    <h4>Customizable Analysis</h4>
+                    <p>Configure analysis parameters, choose specific metrics, and customize reports to match your needs.</p>
+                </div>
+                
+                <div class="feature-card" data-aos="zoom-in" data-aos-delay="500">
+                    <div class="feature-icon-large">
+                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=150&h=150&fit=crop" alt="Integration">
+                    </div>
+                    <h4>Easy Integration</h4>
+                    <p>Integrate with your existing tools via API. Connect to CRM, chat platforms, or custom applications.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Instructions Section -->
+    <section id="instructions" class="instructions-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">How to Use</h2>
+                <p class="section-subtitle">Step-by-Step Guide</p>
+            </div>
+            
+            <div class="instructions-grid">
+                <div class="instruction-step" data-aos="fade-up">
+                    <div class="step-number">1</div>
+                    <div class="step-image">
+                        <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=400&h=300&fit=crop" alt="Choose Input Method">
+                    </div>
+                    <h3>Choose Input Method</h3>
+                    <p>Select from multiple input options: Text (paste or upload file), Audio upload, Video upload, 
+                    Live recording, or Robot interaction. Each method is optimized for different use cases.</p>
+                </div>
+                
+                <div class="instruction-step" data-aos="fade-up" data-aos-delay="100">
+                    <div class="step-number">2</div>
+                    <div class="step-image">
+                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=400&h=300&fit=crop" alt="Process Input">
+                    </div>
+                    <h3>Process Your Input</h3>
+                    <p>For audio/video: Automatic transcription using Whisper or SpeechRecognition. 
+                    For live recording: Real-time capture and transcription. For text: Direct processing. 
+                    Edit transcribed text if needed.</p>
+                </div>
+                
+                <div class="instruction-step" data-aos="fade-up" data-aos-delay="200">
+                    <div class="step-number">3</div>
+                    <div class="step-image">
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=400&h=300&fit=crop" alt="Run Analysis">
+                    </div>
+                    <h3>Run Analysis</h3>
+                    <p>Click "Run Analysis" to process your conversation. The system analyzes power dynamics, 
+                    emotions, cognitive load, and influence networks using advanced NLP techniques.</p>
+                </div>
+                
+                <div class="instruction-step" data-aos="fade-up" data-aos-delay="300">
+                    <div class="step-number">4</div>
+                    <div class="step-image">
+                        <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=400&h=300&fit=crop" alt="Explore & Export">
+                    </div>
+                    <h3>Explore & Export</h3>
+                    <p>Navigate through interactive tabs to explore results. Export as CSV, PDF, or JSON. 
+                    Integrate via API for automated workflows.</p>
+                </div>
+            </div>
+            
+            <!-- Input Method Details -->
+            <div class="input-method-details">
+                <h3 class="details-title">Input Method Details</h3>
+                <div class="details-grid">
+                    <div class="detail-item">
+                        <h4>📝 Text Input</h4>
+                        <ul>
+                            <li>Paste conversation directly</li>
+                            <li>Upload TXT or CSV files</li>
+                            <li>Format: "Speaker: text"</li>
+                            <li>Instant processing</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="detail-item">
+                        <h4>🎤 Audio Upload</h4>
+                        <ul>
+                            <li>Upload MP3, WAV, M4A, FLAC, OGG</li>
+                            <li>Automatic transcription</li>
+                            <li>Choose Whisper or SpeechRecognition</li>
+                            <li>Edit transcribed text</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="detail-item">
+                        <h4>🎥 Video Upload</h4>
+                        <ul>
+                            <li>Upload MP4, AVI, MOV, MKV</li>
+                            <li>Automatic audio extraction</li>
+                            <li>Video transcription</li>
+                            <li>Full conversation analysis</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="detail-item">
+                        <h4>🔴 Live Recording</h4>
+                        <ul>
+                            <li>Record from microphone</li>
+                            <li>Live video recording (optional)</li>
+                            <li>Real-time transcription</li>
+                            <li>Instant analysis</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="detail-item">
+                        <h4>🤖 Robot Interaction</h4>
+                        <ul>
+                            <li>Chatbot conversations</li>
+                            <li>AI assistant dialogues</li>
+                            <li>Human-robot interactions</li>
+                            <li>Automated analysis</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="detail-item">
+                        <h4>🔌 API Integration</h4>
+                        <ul>
+                            <li>REST API endpoints</li>
+                            <li>Batch processing</li>
+                            <li>Webhook support</li>
+                            <li>Custom integrations</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Use Cases Section -->
+    <section class="use-cases-section bg-light">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Use Cases by Input Method</h2>
+                <p class="section-subtitle">Choose the Right Method for Your Scenario</p>
+            </div>
+            
+            <div class="use-cases-grid">
+                <div class="use-case-card" data-aos="fade-up">
+                    <div class="use-case-header">
+                        <h4>Text Input</h4>
+                        <span class="use-case-badge">Best For</span>
+                    </div>
+                    <ul class="use-case-list">
+                        <li>Written conversations (chat logs, emails)</li>
+                        <li>Meeting transcripts</li>
+                        <li>Social media threads</li>
+                        <li>Customer support chats</li>
+                        <li>Quick analysis of text data</li>
+                    </ul>
+                </div>
+                
+                <div class="use-case-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="use-case-header">
+                        <h4>Audio Upload</h4>
+                        <span class="use-case-badge">Best For</span>
+                    </div>
+                    <ul class="use-case-list">
+                        <li>Phone call recordings</li>
+                        <li>Podcast conversations</li>
+                        <li>Interview recordings</li>
+                        <li>Voice messages</li>
+                        <li>Audio-only meetings</li>
+                    </ul>
+                </div>
+                
+                <div class="use-case-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="use-case-header">
+                        <h4>Video Upload</h4>
+                        <span class="use-case-badge">Best For</span>
+                    </div>
+                    <ul class="use-case-list">
+                        <li>Video conference recordings</li>
+                        <li>Interview videos</li>
+                        <li>Presentation recordings</li>
+                        <li>Training session videos</li>
+                        <li>Webinar recordings</li>
+                    </ul>
+                </div>
+                
+                <div class="use-case-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="use-case-header">
+                        <h4>Live Recording</h4>
+                        <span class="use-case-badge">Best For</span>
+                    </div>
+                    <ul class="use-case-list">
+                        <li>Real-time meeting analysis</li>
+                        <li>Live interviews</li>
+                        <li>Ongoing conversations</li>
+                        <li>Streaming analysis</li>
+                        <li>Immediate feedback</li>
+                    </ul>
+                </div>
+                
+                <div class="use-case-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="use-case-header">
+                        <h4>Robot Interaction</h4>
+                        <span class="use-case-badge">Best For</span>
+                    </div>
+                    <ul class="use-case-list">
+                        <li>Chatbot conversations</li>
+                        <li>Virtual assistant dialogues</li>
+                        <li>AI system interactions</li>
+                        <li>Automated customer service</li>
+                        <li>Human-AI collaboration</li>
+                    </ul>
+                </div>
+                
+                <div class="use-case-card" data-aos="fade-up" data-aos-delay="500">
+                    <div class="use-case-header">
+                        <h4>API Integration</h4>
+                        <span class="use-case-badge">Best For</span>
+                    </div>
+                    <ul class="use-case-list">
+                        <li>Automated workflows</li>
+                        <li>Bulk processing</li>
+                        <li>System integrations</li>
+                        <li>Custom applications</li>
+                        <li>Enterprise solutions</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sample Graphs Section -->
+    <section class="sample-graphs-section bg-light">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Sample Visualizations</h2>
+                <p class="section-subtitle">See What the Dashboard Shows</p>
+            </div>
+            
+            <div class="graphs-tabs-container">
+                <div class="graphs-tabs-nav">
+                    <button class="graph-tab-btn active" data-graph-tab="power">Power Dynamics</button>
+                    <button class="graph-tab-btn" data-graph-tab="emotions">Emotions</button>
+                    <button class="graph-tab-btn" data-graph-tab="cognitive">Cognitive Load</button>
+                    <button class="graph-tab-btn" data-graph-tab="network">Network</button>
+                    <button class="graph-tab-btn" data-graph-tab="overview">Overview</button>
+                </div>
+                
+                <div class="graphs-tabs-content">
+                    <!-- Power Dynamics Graphs -->
+                    <div class="graph-tab-pane active" id="power-graphs">
+                        <div class="graph-grid">
+                            <div class="graph-card">
+                                <h4>Overall Power Scores</h4>
+                                <div id="power-bar-chart" class="sample-chart"></div>
+                                <p class="graph-description">Bar chart showing power scores for each speaker. Higher scores indicate more dominant participants.</p>
+                            </div>
+                            <div class="graph-card">
+                                <h4>Power Dynamics Over Time</h4>
+                                <div id="power-heatmap" class="sample-chart"></div>
+                                <p class="graph-description">Heatmap showing how power shifts throughout the conversation across different time windows.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Emotions Graphs -->
+                    <div class="graph-tab-pane" id="emotions-graphs">
+                        <div class="graph-grid">
+                            <div class="graph-card">
+                                <h4>Emotion Distribution</h4>
+                                <div id="emotion-pie-chart" class="sample-chart"></div>
+                                <p class="graph-description">Pie chart showing the distribution of emotions detected across the conversation (joy, sadness, anger, fear, surprise, disgust, neutral).</p>
+                            </div>
+                            <div class="graph-card">
+                                <h4>Emotion Trajectory</h4>
+                                <div id="emotion-line-chart" class="sample-chart"></div>
+                                <p class="graph-description">Line chart tracking how emotions evolve for each speaker over time, showing emotional progression.</p>
+                            </div>
+                            <div class="graph-card">
+                                <h4>Emotional Contagion Matrix</h4>
+                                <div id="contagion-heatmap" class="sample-chart"></div>
+                                <p class="graph-description">Heatmap showing how emotions spread between speakers. Bright colors indicate strong emotional influence.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Cognitive Load Graphs -->
+                    <div class="graph-tab-pane" id="cognitive-graphs">
+                        <div class="graph-grid">
+                            <div class="graph-card">
+                                <h4>Cognitive Load Over Time</h4>
+                                <div id="cognitive-line-chart" class="sample-chart"></div>
+                                <p class="graph-description">Line chart showing how conversation complexity changes over time. Higher values indicate more complex, information-dense moments.</p>
+                            </div>
+                            <div class="graph-card">
+                                <h4>Cognitive Load by Speaker</h4>
+                                <div id="cognitive-bar-chart" class="sample-chart"></div>
+                                <p class="graph-description">Bar chart comparing average cognitive load for each speaker, showing who uses more complex language.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Network Graph -->
+                    <div class="graph-tab-pane" id="network-graphs">
+                        <div class="graph-grid">
+                            <div class="graph-card full-width">
+                                <h4>Influence Network Graph</h4>
+                                <div id="network-graph" class="sample-chart network-chart"></div>
+                                <p class="graph-description">Interactive network graph showing influence relationships. Node size represents power, edges show influence connections. Hover for details.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Overview Graphs -->
+                    <div class="graph-tab-pane" id="overview-graphs">
+                        <div class="graph-grid">
+                            <div class="graph-card">
+                                <h4>Speaking Time Distribution</h4>
+                                <div id="speaking-time-pie" class="sample-chart"></div>
+                                <p class="graph-description">Pie chart showing participation balance - how much each speaker contributes to the conversation.</p>
+                            </div>
+                            <div class="graph-card">
+                                <h4>Important Words</h4>
+                                <div id="words-bar-chart" class="sample-chart"></div>
+                                <p class="graph-description">Bar chart of top important words, helping identify main topics and keywords in the conversation.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sample Data Section -->
+    <section class="sample-data-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Sample Conversation Format</h2>
+                <p class="section-subtitle">Example Input Format</p>
+            </div>
+            
+            <div class="sample-container">
+                <div class="sample-code">
+                    <pre><code>Alice: Hello everyone, let's start the meeting.
+Bob: Sure, I'm ready.
+Alice: Today we'll discuss the quarterly results.
+Bob: Great, I have some concerns about the numbers.
+Charlie: Actually, I think the numbers look good.
+Alice: Let me address Bob's concerns first.
+Bob: Thank you, I appreciate that.
+Charlie: But we should also consider the market trends.
+Alice: Good point, Charlie. Let's look at both aspects.</code></pre>
+                </div>
+                <div class="sample-info">
+                    <h3>Format Requirements</h3>
+                    <ul>
+                        <li>Each line should follow: "Speaker: text"</li>
+                        <li>Speaker names can be any text</li>
+                        <li>Multiple speakers are supported</li>
+                        <li>No special formatting required</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>NLP Conversation Analyzer</h4>
+                    <p>Advanced multi-dimensional analysis of conversations using state-of-the-art NLP techniques.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="techniques.html">NLP Techniques</a></li>
+                        <li><a href="applications.html">Applications</a></li>
+                        <li><a href="features.html">Features</a></li>
+                        <li><a href="demo.html">Demo</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Technologies</h4>
+                    <ul>
+                        <li>Transformers (RoBERTa)</li>
+                        <li>NetworkX</li>
+                        <li>spaCy</li>
+                        <li>Streamlit</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 NLP Conversation Analyzer. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
+

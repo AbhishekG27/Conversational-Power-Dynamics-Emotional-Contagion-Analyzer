@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NLP Techniques - Conversation Analyzer</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <a href="index.html" style="text-decoration: none; display: flex; align-items: center; gap: 10px;">
+                    <img src="https://images.unsplash.com/photo-1611162617474-5b21e879e113?w=80&h=80&fit=crop&crop=center" alt="Logo" class="logo-img">
+                    <span class="logo-text" style="display: none;">NLP Analyzer</span>
+                </a>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="techniques.html" class="nav-link active">NLP Techniques</a></li>
+                <li><a href="applications.html" class="nav-link">Applications</a></li>
+                <li><a href="features.html" class="nav-link">Features</a></li>
+                <li><a href="demo.html" class="nav-link">Demo</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Techniques Hero -->
+    <section class="page-hero">
+        <div class="page-hero-background">
+            <div class="gradient-orb orb-1"></div>
+            <div class="gradient-orb orb-2"></div>
+        </div>
+        <div class="container">
+            <div class="page-hero-content">
+                <h1 class="page-title">NLP Techniques</h1>
+                <p class="page-subtitle">18 Advanced NLP Methods Powering the Analysis</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Techniques Section -->
+    <section class="techniques-page">
+        <div class="container">
+            <div class="tabs-container">
+                <div class="tabs-nav">
+                    <button class="tab-btn active" data-tab="transformer">Transformers</button>
+                    <button class="tab-btn" data-tab="nlp-core">Core NLP</button>
+                    <button class="tab-btn" data-tab="analysis">Analysis</button>
+                    <button class="tab-btn" data-tab="network">Network</button>
+                </div>
+                
+                <div class="tabs-content">
+                    <!-- Transformer Tab -->
+                    <div class="tab-pane active" id="transformer">
+                        <div class="techniques-grid">
+                            <div class="technique-card" data-aos="fade-up">
+                                <div class="technique-image">
+                                    <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=500&fit=crop" alt="Transformer Emotion Detection">
+                                </div>
+                                <div class="technique-header">
+                                    <span class="technique-number">01</span>
+                                    <h3>Transformer Emotion Detection</h3>
+                                </div>
+                                <div class="technique-body">
+                                    <p class="technique-model">Model: j-hartmann/emotion-english-distilroberta-base</p>
+                                    <p>Fine-tuned RoBERTa model for emotion classification. Detects 7 emotion classes (joy, sadness, anger, fear, surprise, disgust, neutral) with probability scores.</p>
+                                    <ul class="technique-features">
+                                        <li>Pre-trained transformer pipeline</li>
+                                        <li>Context-aware emotion detection</li>
+                                        <li>Fallback keyword-based detection</li>
+                                        <li>Real-time emotion classification</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            
+                            <div class="technique-card" data-aos="fade-up" data-aos-delay="100">
+                                <div class="technique-image">
+                                    <img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?w=800&h=500&fit=crop" alt="Text Classification">
+                                </div>
+                                <div class="technique-header">
+                                    <span class="technique-number">02</span>
+                                    <h3>Text Classification</h3>
+                                </div>
+                                <div class="technique-body">
+                                    <p class="technique-model">Method: Sequence Classification</p>
+                                    <p>Transformer-based classification using RoBERTa encoder with classification head. Handles context and sentiment for accurate emotion labeling.</p>
+                                    <ul class="technique-features">
+                                        <li>Encodes text using transformer</li>
+                                        <li>Classification head outputs probabilities</li>
+                                        <li>Context-aware predictions</li>
+                                        <li>Multi-label classification support</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Core NLP Tab -->
+                    <div class="tab-pane" id="nlp-core">
+                        <div class="techniques-grid">
+                            <div class="technique-card" data-aos="fade-up">
+                                <div class="technique-image">
+                                    <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&h=500&fit=crop" alt="Named Entity Recognition">
+                                </div>
+                                <div class="technique-header">
+                                    <span class="technique-number">03</span>
+                                    <h3>Named Entity Recognition</h3>
+                                </div>
+                                <div class="technique-body">
+                                    <p class="technique-model">Model: spaCy en_core_web_sm</p>
+                                    <p>Statistical NER with linguistic features. Identifies person names, organizations, locations, dates, and more for topic extraction.</p>
+                                    <ul class="technique-features">
+                                        <li>Tokenizes and tags text</li>
+                                        <li>Identifies entity boundaries</li>
+                                        <li>Classifies entity types</li>
+                                        <li>Multi-entity detection</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            
+                            <div class="technique-card" data-aos="fade-up" data-aos-delay="100">
+                                <div class="technique-image">
+                                    <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=800&h=500&fit=crop" alt="POS Tagging">
+                                </div>
+                                <div class="technique-header">
+                                    <span class="technique-number">04</span>
+                                    <h3>POS Tagging</h3>
+                                </div>
+                                <div class="technique-body">
+                                    <p class="technique-model">Method: Statistical Tagger</p>
+                                    <p>Assigns grammatical tags (NOUN, VERB, PROPN) using context window. Used for keyword extraction and technical term identification.</p>
+                                    <ul class="technique-features">
+                                        <li>Context-based disambiguation</li>
+                                        <li>Keyword extraction support</li>
+                                        <li>Technical term identification</li>
+                                        <li>Accurate grammatical analysis</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            
+                            <div class="technique-card" data-aos="fade-up" data-aos-delay="200">
+                                <div class="technique-image">
+                                    <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=800&h=500&fit=crop" alt="Dependency Parsing">
+                                </div>
+                                <div class="technique-header">
+                                    <span class="technique-number">05</span>
+                                    <h3>Dependency Parsing</h3>
+                                </div>
+                                <div class="technique-body">
+                                    <p class="technique-model">Method: Transition-based Parser</p>
+                                    <p>Builds syntactic tree structure with dependency relationships. Used for passive voice detection and sentence complexity analysis.</p>
+                                    <ul class="technique-features">
+                                        <li>Syntactic tree construction</li>
+                                        <li>Passive voice detection</li>
+                                        <li>Complexity analysis</li>
+                                        <li>Relationship mapping</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            
+                            <div class="technique-card" data-aos="fade-up" data-aos-delay="300">
+                                <div class="technique-image">
+                                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&h=500&fit=crop" alt="Keyword Extraction">
+                                </div>
+                                <div class="technique-header">
+                                    <span class="technique-number">06</span>
+                                    <h3>Keyword Extraction</h3>
+                                </div>
+                                <div class="technique-body">
+                                    <p class="technique-model">Methods: POS-based, Frequency-based</p>
+                                    <p>Extracts important keywords using POS filtering, frequency analysis, and stop word removal. Used for topic identification.</p>
+                                    <ul class="technique-features">
+                                        <li>POS-based filtering</li>
+                                        <li>Stop word removal</li>
+                                        <li>Lemmatized keywords</li>
+                                        <li>Frequency ranking</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Analysis Tab -->
+                    <div class="tab-pane" id="analysis">
+                        <div class="techniques-grid">
+                            <div class="technique-card" data-aos="fade-up">
+                                <div class="technique-image">
+                                    <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=800&h=500&fit=crop" alt="Text Readability">
+                                </div>
+                                <div class="technique-header">
+                                    <span class="technique-number">07</span>
+                                    <h3>Text Readability Analysis</h3>
+                                </div>
+                                <div class="technique-body">
+                                    <p class="technique-model">Metrics: Flesch, SMOG, Flesch-Kincaid</p>
+                                    <p>Calculates readability scores using syllable counts and sentence length. Estimates reading difficulty for cognitive load assessment.</p>
+                                    <ul class="technique-features">
+                                        <li>Multiple readability metrics</li>
+                                        <li>Syllable counting</li>
+                                        <li>Reading difficulty estimation</li>
+                                        <li>Grade level calculation</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            
+                            <div class="technique-card" data-aos="fade-up" data-aos-delay="100">
+                                <div class="technique-image">
+                                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=800&h=500&fit=crop" alt="Lexical Diversity">
+                                </div>
+                                <div class="technique-header">
+                                    <span class="technique-number">08</span>
+                                    <h3>Lexical Diversity</h3>
+                                </div>
+                                <div class="technique-body">
+                                    <p class="technique-model">Metric: Type-Token Ratio (TTR)</p>
+                                    <p>Measures vocabulary richness by comparing unique words to total words. Higher ratio indicates more diverse vocabulary and complexity.</p>
+                                    <ul class="technique-features">
+                                        <li>Unique word counting</li>
+                                        <li>Vocabulary richness measurement</li>
+                                        <li>Complexity indication</li>
+                                        <li>Statistical analysis</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            
+                            <div class="technique-card" data-aos="fade-up" data-aos-delay="200">
+                                <div class="technique-image">
+                                    <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&h=500&fit=crop" alt="Syntactic Complexity">
+                                </div>
+                                <div class="technique-header">
+                                    <span class="technique-number">09</span>
+                                    <h3>Syntactic Complexity</h3>
+                                </div>
+                                <div class="technique-body">
+                                    <p class="technique-model">Methods: Structure Detection</p>
+                                    <p>Detects complex grammatical structures including subordinate clauses and passive voice. Measures average sentence complexity.</p>
+                                    <ul class="technique-features">
+                                        <li>Subordinate clause counting</li>
+                                        <li>Passive voice detection</li>
+                                        <li>Sentence complexity measurement</li>
+                                        <li>Structural pattern analysis</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            
+                            <div class="technique-card" data-aos="fade-up" data-aos-delay="300">
+                                <div class="technique-image">
+                                    <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=800&h=500&fit=crop" alt="Topic Shift Detection">
+                                </div>
+                                <div class="technique-header">
+                                    <span class="technique-number">10</span>
+                                    <h3>Topic Shift Detection</h3>
+                                </div>
+                                <div class="technique-body">
+                                    <p class="technique-model">Method: Pattern-based Detection</p>
+                                    <p>Identifies topic changes using keyword comparison and transition markers. Monitors conversation flow for power dynamics analysis.</p>
+                                    <ul class="technique-features">
+                                        <li>Transition keyword detection</li>
+                                        <li>Conversation flow monitoring</li>
+                                        <li>Topic introduction tracking</li>
+                                        <li>Pattern recognition</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            
+                            <div class="technique-card" data-aos="fade-up" data-aos-delay="400">
+                                <div class="technique-image">
+                                    <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=800&h=500&fit=crop" alt="Interruption Detection">
+                                </div>
+                                <div class="technique-header">
+                                    <span class="technique-number">11</span>
+                                    <h3>Interruption Detection</h3>
+                                </div>
+                                <div class="technique-body">
+                                    <p class="technique-model">Methods: Temporal & Linguistic Analysis</p>
+                                    <p>Detects interruptions using response time analysis, linguistic cues, and turn-taking patterns. Analyzes conversation dominance.</p>
+                                    <ul class="technique-features">
+                                        <li>Response time measurement</li>
+                                        <li>Interruption keyword detection</li>
+                                        <li>Turn-taking pattern analysis</li>
+                                        <li>Dominance calculation</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            
+                            <div class="technique-card" data-aos="fade-up" data-aos-delay="500">
+                                <div class="technique-image">
+                                    <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&h=500&fit=crop" alt="Temporal Analysis">
+                                </div>
+                                <div class="technique-header">
+                                    <span class="technique-number">12</span>
+                                    <h3>Temporal Sequence Analysis</h3>
+                                </div>
+                                <div class="technique-body">
+                                    <p class="technique-model">Methods: Trajectory Tracking</p>
+                                    <p>Tracks emotions across conversation turns, measures stability/change, and identifies emotional cascades for temporal pattern analysis.</p>
+                                    <ul class="technique-features">
+                                        <li>Emotion trajectory tracking</li>
+                                        <li>Cascade detection</li>
+                                        <li>Temporal pattern analysis</li>
+                                        <li>Time-series modeling</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Network Tab -->
+                    <div class="tab-pane" id="network">
+                        <div class="techniques-grid">
+                            <div class="technique-card" data-aos="fade-up">
+                                <div class="technique-image">
+                                    <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&h=500&fit=crop" alt="Network Analysis">
+                                </div>
+                                <div class="technique-header">
+                                    <span class="technique-number">13</span>
+                                    <h3>Graph-Based Network Analysis</h3>
+                                </div>
+                                <div class="technique-body">
+                                    <p class="technique-model">Library: NetworkX</p>
+                                    <p>Social network analysis using directed graphs. Calculates centrality metrics (PageRank, Betweenness) and detects communities.</p>
+                                    <ul class="technique-features">
+                                        <li>Directed graph construction</li>
+                                        <li>Centrality metrics calculation</li>
+                                        <li>Community detection</li>
+                                        <li>Path analysis</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            
+                            <div class="technique-card" data-aos="fade-up" data-aos-delay="100">
+                                <div class="technique-image">
+                                    <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=800&h=500&fit=crop" alt="Semantic Similarity">
+                                </div>
+                                <div class="technique-header">
+                                    <span class="technique-number">14</span>
+                                    <h3>Semantic Similarity</h3>
+                                </div>
+                                <div class="technique-body">
+                                    <p class="technique-model">Method: Emotion Category Grouping</p>
+                                    <p>Compares emotions by grouping into positive/negative categories. Detects emotion matching between speakers for contagion analysis.</p>
+                                    <ul class="technique-features">
+                                        <li>Emotion category grouping</li>
+                                        <li>Emotion matching detection</li>
+                                        <li>Contagion analysis support</li>
+                                        <li>Similarity scoring</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>NLP Conversation Analyzer</h4>
+                    <p>Advanced multi-dimensional analysis of conversations using state-of-the-art NLP techniques.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="techniques.html">NLP Techniques</a></li>
+                        <li><a href="applications.html">Applications</a></li>
+                        <li><a href="features.html">Features</a></li>
+                        <li><a href="demo.html">Demo</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Technologies</h4>
+                    <ul>
+                        <li>Transformers (RoBERTa)</li>
+                        <li>NetworkX</li>
+                        <li>spaCy</li>
+                        <li>Streamlit</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 NLP Conversation Analyzer. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
+
